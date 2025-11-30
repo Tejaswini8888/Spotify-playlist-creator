@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# PyCharm settings
+.idea/
+
+# Mac / Windows junk
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Spotify token
+token.txt
+
+
+# Output files
+*.txt
